@@ -1,11 +1,11 @@
 {
   "name": "@andy1uu-utils/vite-plus-config",
-  "version": "1.0.3",
   "repository": {
     "type": "git",
     "url": "https://github.com/andy1uu/utils.git",
     "directory": "npm/packages/vite-plus-config"
   },
+  "version": "1.0.4",
   "type": "module",
   "files": [
     "dist"
