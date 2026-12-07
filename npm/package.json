@@ -1,0 +1,35 @@
+{
+  "name": "@andy1uu-utils/workspace",
+  "version": "1.0.2",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@changesets/cli": "3.1.0",
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2",
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
+    "vite-plus": "1.9.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  {
+    "scripts": {
+      "build": "vp run build",
+      "changeset": "vp exec changeset",
+      "update-package-versions": "vp exec changeset version && pnpm install --no-frozen-lockfile",
+      "release": "vp run build && vp pm publish --no-git-checks && vp exec changeset tag"
+    }
+  }
+}
