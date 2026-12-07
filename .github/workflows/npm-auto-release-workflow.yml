@@ -41,6 +41,7 @@ jobs:
           publish-script: pnpm release
           commit-message: "chore: update package versions"
           pr-title: "chore: update package versions"
+          create-github-releases: true
           cwd: ./npm
         env:
           NPM_CONFIG_PROVENANCE: true
