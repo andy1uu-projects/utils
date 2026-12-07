@@ -20,7 +20,8 @@
     }
   },
   "scripts": {
-    "build": "vp pack"
+    "build": "vp pack",
+    "prepublishOnly": "vp pack"
   },
   "peerDependencies": {
     "vite-plus": "*"
