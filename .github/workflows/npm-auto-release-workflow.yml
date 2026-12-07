@@ -26,14 +26,14 @@ jobs:
           fetch-depth: 0
 
       - name: Setup Vite+ & Node.js
-        uses: voidzero-dev/setup-vp@v1
+        uses: voidzero-dev/setup-vp@v1.22.0
         with:
           node-version: 26
           working-directory: ./npm
           cache: true
-          run-install:
-            cwd: ./npm
-            args: ['--frozen-lockfile']
+          run-install: |
+            - cwd: ./npm
+              args: ['--frozen-lockfile']
 
       - name: Create Release Pull Request or Publish to npm
         id: changesets
