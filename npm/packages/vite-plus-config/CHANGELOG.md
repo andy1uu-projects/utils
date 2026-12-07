@@ -1,0 +1,9 @@
+# @andy1uu-utils/vite-plus-config
+
+## 1.0.3
+
+### Patch Changes
+
+- [`ce00f55`](https://github.com/andy1uu/utils/commit/ce00f55224c59860af55e3047e37ccfabd033735c154b1956602b52a1f495dc3) Thanks [@andy1uu](https://github.com/andy1uu)! - Make a workspace for all future utils
+
+- [`6e4ec6a`](https://github.com/andy1uu/utils/commit/6e4ec6a7234c309a7ba94466d281b0f50ad6e7c2182c06dd1c125a0c38c31bfb) Thanks [@andy1uu](https://github.com/andy1uu)! - More fixes for changeset
