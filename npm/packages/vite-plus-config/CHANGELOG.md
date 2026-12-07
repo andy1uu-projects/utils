@@ -1,5 +1,11 @@
 # @andy1uu-utils/vite-plus-config
 
+## 1.1.1
+
+### Patch Changes
+
+- [`e1b950f`](https://github.com/andy1uu/utils/commit/e1b950f4c5b3ec151a8f087be5ebfeea9ad1f96aada459aea369fef9877356b8) Thanks [@andy1uu](https://github.com/andy1uu)! - Add verbose logging
+
 ## 1.1.0
 
 ### Minor Changes

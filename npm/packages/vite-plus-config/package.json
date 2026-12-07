@@ -5,7 +5,7 @@
     "url": "https://github.com/andy1uu/utils.git",
     "directory": "npm/packages/vite-plus-config"
   },
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "module",
   "files": [
     "dist"
