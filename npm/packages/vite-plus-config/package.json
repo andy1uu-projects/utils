@@ -19,5 +19,8 @@
   },
   "peerDependencies": {
     "vite-plus": "*"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
