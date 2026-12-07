@@ -21,8 +21,7 @@
   },
   "scripts": {
     "build": "vp pack",
-    "prepublishOnly": "vp pack"
-  },
+    "prepublishOnly": "vp pack"  },
   "peerDependencies": {
     "vite-plus": "*"
   },
