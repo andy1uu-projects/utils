@@ -24,12 +24,10 @@
     "access": "public"
   },
   "sideEffects": false,
-  {
-    "scripts": {
-      "build": "vp run build",
-      "changeset": "vp exec changeset",
-      "update-package-versions": "vp exec changeset version && pnpm install --no-frozen-lockfile",
-      "release": "vp run build && vp pm publish --no-git-checks && vp exec changeset tag"
-    }
+  "scripts": {
+    "build": "vp run build",
+    "changeset": "vp exec changeset",
+    "update-package-versions": "vp exec changeset version && pnpm install --no-frozen-lockfile",
+    "release": "vp run build && vp pm publish --no-git-checks && vp exec changeset tag"
   }
 }
