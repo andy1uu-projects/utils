@@ -1,5 +1,11 @@
 # @andy1uu-utils/vite-plus-config
 
+## 1.1.0
+
+### Minor Changes
+
+- [`369522a`](https://github.com/andy1uu/utils/commit/369522af32d1f7d7d9f55185079185628ca921634cb6514bfcc9e0801a28e4ee) Thanks [@andy1uu](https://github.com/andy1uu)! - Actually make vp run build build
+
 ## 1.0.5
 
 ### Patch Changes
