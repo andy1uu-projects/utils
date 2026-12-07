@@ -31,9 +31,6 @@ jobs:
           node-version: 26
           working-directory: ./npm
           cache: true
-          run-install: |
-            - cwd: ./npm
-              args: ['--frozen-lockfile']
 
       - name: Create Release Pull Request or Publish to npm
         id: changesets
