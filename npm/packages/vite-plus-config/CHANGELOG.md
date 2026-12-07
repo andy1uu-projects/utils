@@ -1,5 +1,11 @@
 # @andy1uu-utils/vite-plus-config
 
+## 1.1.3
+
+### Patch Changes
+
+- [`65c6407`](https://github.com/andy1uu/utils/commit/65c6407a25395edb3d2138563efd2e8f9006875c83877f3d15753b1c75f0239b) Thanks [@andy1uu](https://github.com/andy1uu)! - Will this work
+
 ## 1.1.2
 
 ### Patch Changes
