@@ -34,15 +34,15 @@ jobs:
 
       - name: Create Release Pull Request or Publish to npm
         id: changesets
-        uses: changesets/action@v1
+        uses: changesets/action@v2
         with:
-          version: pnpm update-package-versions
-          publish: pnpm release
-          commit: "chore: update package versions"
-          title: "chore: update package versions"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          version-script: pnpm update-package-versions
+          publish-script: pnpm release
+          commit-message: "chore: update package versions"
+          pr-title: "chore: update package versions"
           cwd: ./npm
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_CONFIG_PROVENANCE: true
           NPM_CONFIG_LOGLEVEL: verbose
           FORCE_COLOR: 1
