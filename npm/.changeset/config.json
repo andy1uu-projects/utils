@@ -10,9 +10,7 @@
     }
   ],
   "commit": false,
-  "ignore": [
-    "@andy1uu-utils/workspace"
-  ],
+  "ignore": ["@andy1uu-utils/workspace"],
   "fixed": [],
   "linked": [],
   "updateInternalDependencies": "patch",

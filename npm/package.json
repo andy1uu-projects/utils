@@ -2,10 +2,21 @@
   "name": "@andy1uu-utils/workspace",
   "version": "1.0.2",
   "private": true,
-  "type": "module",
   "workspaces": [
     "packages/*"
   ],
+  "type": "module",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vp run -r build",
+    "changeset": "vp exec changeset",
+    "update-package-versions": "vp exec changeset version && pnpm install --no-frozen-lockfile",
+    "release": "vp run -r build && vp pm publish -r --filter !@andy1uu-utils/workspace --no-git-checks && vp exec changeset git-tag && git push origin --tags",
+    "prepare": "cd .. && husky npm/.husky"
+  },
   "devDependencies": {
     "@changesets/changelog-github": "2.0.1",
     "@changesets/cli": "3.1.0",
@@ -22,17 +33,5 @@
       "version": "12.26.0",
       "onFail": "download"
     }
-  },
-  "publishConfig": {
-    "access": "public"
-  },
-  "sideEffects": false,
-  "scripts": {
-    "build": "vp run -r build",
-    "changeset": "vp exec changeset",
-    "update-package-versions": "vp exec changeset version && pnpm install --no-frozen-lockfile",
-    "release": "vp run -r build && vp pm publish -r --filter !@andy1uu-utils/workspace --no-git-checks && vp exec changeset git-tag && git push origin --tags",
-    "prepare": "cd .. && husky npm/.husky"
-
   }
 }

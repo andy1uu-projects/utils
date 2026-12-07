@@ -1,8 +1,15 @@
-import { defineConfig, type UserConfig } from 'vite-plus';
+import { defineConfig, type UserConfig } from "vite-plus";
 
 const vitePlusConfig: UserConfig = defineConfig({
   fmt: {
-    // Your shared Oxfmt settings
+    printWidth: 100,
+    tabWidth: 2,
+    useTabs: false,
+    semi: true,
+    singleQuote: false,
+    trailingComma: "all",
+    bracketSpacing: true,
+    arrowParens: "always",
   },
   lint: {
     // Your shared Oxlint rules
