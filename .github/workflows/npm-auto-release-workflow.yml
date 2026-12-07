@@ -30,6 +30,9 @@ jobs:
 
       - name: Install Dependencies
         run: pnpm install --frozen-lockfile
+        with:
+          node-version: 26
+          working-directory: ./npm
 
       - name: Create Release Pull Request or Publish to npm
         id: changesets
@@ -39,6 +42,8 @@ jobs:
           publish: pnpm release
           commit: "chore: update package versions"
           title: "chore: update package versions"
+          node-version: 26
+          working-directory: ./npm
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_CONFIG_PROVENANCE: true
