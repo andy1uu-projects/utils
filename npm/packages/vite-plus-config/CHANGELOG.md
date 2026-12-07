@@ -1,5 +1,11 @@
 # @andy1uu-utils/vite-plus-config
 
+## 1.0.4
+
+### Patch Changes
+
+- [`e3466d7`](https://github.com/andy1uu/utils/commit/e3466d7d0e73dc0633601b1653651202f5691ba8f3d7a17bd8181cfbc823fce5) Thanks [@andy1uu](https://github.com/andy1uu)! - See if this pushes the tag
+
 ## 1.0.3
 
 ### Patch Changes

@@ -1,6 +1,6 @@
 {
   "name": "@andy1uu-utils/vite-plus-config",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "type": "module",
   "files": [
     "dist"
