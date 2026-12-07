@@ -28,6 +28,6 @@
     "build": "vp run build",
     "changeset": "vp exec changeset",
     "update-package-versions": "vp exec changeset version && pnpm install --no-frozen-lockfile",
-    "release": "vp run build && vp pm publish -r --filter !@andy1uu-utils/workspace --no-git-checks && vp exec changeset tag"
+    "release": "vp run build && vp pm publish -r --filter !@andy1uu-utils/workspace --no-git-checks && vp exec changeset git-tag && git push --follow-tags"
   }
 }
