@@ -1,5 +1,11 @@
 # @andy1uu-utils/vite-plus-config
 
+## 1.0.5
+
+### Patch Changes
+
+- [`1d87f1e`](https://github.com/andy1uu/utils/commit/1d87f1ef0746ec20fc15d1b4cf33cd10fcf01f9c6eee376ad1ae5cc1c72644d9) Thanks [@andy1uu](https://github.com/andy1uu)! - Fix build process
+
 ## 1.0.4
 
 ### Patch Changes
