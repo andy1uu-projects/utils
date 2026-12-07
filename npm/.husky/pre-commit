@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+. "$(dirname "$0")/h"
+
+cd npm && pnpm changeset-conventional
+git add .changeset
