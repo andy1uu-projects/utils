@@ -21,20 +21,20 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
       - name: Setup Vite+ & Node.js
         uses: voidzero-dev/setup-vp@v1.23.2
         with:
-          node-version: 26
+          node-version: 26.15.1
           working-directory: ./npm
           cache: true
 
       - name: Create Release Pull Request or Publish to npm
         id: changesets
-        uses: changesets/action@v2
+        uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           version-script: pnpm update-package-versions
