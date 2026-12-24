@@ -4,10 +4,12 @@ on:
   pull_request:
     types: [opened, synchronize, reopened]
 
+permissions:
+  contents: read
+  pull-requests: write
+
+
 jobs:
   pr-labeler:
     name: Pull Request Labeler
-    permissions:
-      contents: read
-      pull-requests: write
     uses: andy1uu-projects/.github/.github/workflows/pull-request-labeler.yml@main
