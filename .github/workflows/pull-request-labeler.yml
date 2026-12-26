@@ -12,4 +12,4 @@ permissions:
 jobs:
   pr-labeler:
     name: Pull Request Labeler
-    uses: andy1uu-projects/.github/.github/workflows/pull-request-labeler.yml@main
+    uses: andy1uu-projects/.github/.github/workflows/pull-request-labeler.yml@78f5efeb97cb5dde60648a2fc8a45d4510e1d6b97c8cca3ea95118953069230f # main
