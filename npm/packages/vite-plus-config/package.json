@@ -3,9 +3,9 @@
   "version": "1.1.4",
   "repository": {
     "type": "git",
-    "url": "https://github.com/andy1uu/utils.git",
+    "url": "https://github.com/andy1uu-projects/utils.git",
     "directory": "npm/packages/vite-plus-config"
-  },
+  }
   "files": [
     "dist"
   ],
