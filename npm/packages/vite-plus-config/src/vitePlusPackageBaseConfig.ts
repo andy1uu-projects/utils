@@ -1,5 +1,5 @@
-import { mergeConfig } from 'vite-plus';
-import type { UserConfig } from 'vite-plus';
+import { mergeConfig } from "vite-plus";
+import type { UserConfig } from "vite-plus";
 
 import vitePlusBaseConfig from "./vitePlusBaseConfig";
 

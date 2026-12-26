@@ -59,6 +59,7 @@ const vitePlusBaseConfig: UserConfig = defineConfig({
       "vitest",
     ],
     rules: {
+      curly: ["error", "all"],
       "eslint/no-duplicate-imports": ["error", { allowSeparateTypeImports: true }],
       "eslint/sort-imports": "off",
       "import/no-default-export": "off",
