@@ -5,7 +5,7 @@
 ### Patch Changes
 
 - [#17](https://github.com/andy1uu-projects/utils/pull/17) [`d9dcb83`](https://github.com/andy1uu-projects/utils/commit/d9dcb83d36baa4c88672d50d990898bf6e632d6509ad7098538db2f8ef71243e) Thanks [@andy1uu](https://github.com/andy1uu)! - chore(deps): update non-major dependencies ([#14](https://github.com/andy1uu/utils/issues/14))
-  
+
   Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
 
 ## 1.1.3
